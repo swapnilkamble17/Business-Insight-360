@@ -7,7 +7,7 @@
 * **Enables faster**, informed decision-making
 * **Replaces** static Excel reports with interactive dashboards
 ## Live Dashboard 
-[View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTVjZGYwNjYtZjg3Zi00ZDI3LWExODgtMzg1OWYxYTYzMjQ4IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9) 
+[View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTVjZGYwNjYtZjg3Zi00ZDI3LWExODgtMzg1OWYxYTYzMjQ4IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=79edde0801b9a81d5105)
 ## 🚀 Key Dashboard Views
 ### 1. Finance View
  * **Purpose**: Provides a detailed Profit & Loss (P&L) statement for customers, products, and countries.
